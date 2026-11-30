@@ -268,6 +268,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .case-header .back img { width: 24.26px; height: 22.31px; }
 .case-header .brand { text-transform: uppercase; }
 .case-header .location { justify-self: end; gap: 7px; }
+.case-header .site-nav { justify-self: end; font-weight: 400; }
 
 .hero { display: flex; justify-content: center; padding-top: var(--hero-pt, 9px); }
 .hero video { object-fit: cover; }
@@ -439,7 +440,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   content: "";
   width: 4px;
   height: 4px;
-  background: url(assets/nav-dot.svg) no-repeat center / 4px 4px;
+  border-radius: 50%;
+  background: currentColor;   /* same 4px dot as the design, in the text colour (white on case pages) */
 }
 .site-nav a:not([aria-current]):hover { text-decoration: underline; text-underline-offset: 4px; }
 
@@ -589,7 +591,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   .highlights__grid { grid-template-columns: 1fr; margin-top: 32px; row-gap: 48px; }
   .timeline .what { font-size: 17px; }
 
-  .case-header { padding-top: 24px; }
+  .case-header { padding-top: 24px; grid-template-columns: auto 1fr; column-gap: 16px; }
+  .case-header .brand { display: none; }
   .hero { padding-top: 32px; }
   .hero video { width: 100% !important; max-width: 300px; }
   .hero--farm video { max-width: none; border-radius: 20px; }
