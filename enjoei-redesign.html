@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>enjoei redesign — Carolina Lamim</title>
+  <meta name="description" content="Case study: design framework and redesign of the enjoei app, 2024/25.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="case">
+  <header class="container case-header">
+    <a class="back" href="index.html" aria-label="Back to home"><img src="assets/back-arrow.svg" alt="" width="24.2649" height="22.3083"></a>
+    <span class="brand">Enjoei</span>
+    <span class="location">SP <img src="assets/dot-white.svg" alt="" width="3" height="3"> BR</span>
+  </header>
+
+  <div class="hero hero--phone">
+    <video src="assets/red-hero.mp4" poster="assets/red-hero-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the new enjoei home"></video>
+  </div>
+
+  <main class="panel panel--end" style="--panel-pb:0">
+    <div class="container">
+      <h1 class="project-title case-title">enjoei <span class="sep sep--dot"><img src="assets/title-dot.svg" alt="" width="9" height="9"></span> redesign 24/25</h1>
+
+      <div class="facts" style="--facts-mt:141px">
+        <div>
+          <h2 class="label">Missão</h2>
+          <p>Criar uma estrutura de produto que refletisse o objetivo estratégico de estimular a descoberta contínua de produtos de segunda mão por meio de uma navegação agradável e envolvente. Para isso, combinamos uma jornada de descoberta baseada na recomendação massiva de produtos/tópicos similares com uma área onde os produtos de interesse podem ser salvos para mais tarde.</p>
+        </div>
+        <div>
+          <h2 class="label">Client</h2>
+          <p class="client-name">enjoei</p>
+          <p class="client-place">São Paulo, SP - Brazil</p>
+        </div>
+        <div>
+          <h2 class="label">Objetivo</h2>
+          <p>Fui responsável por conceber a solução em si, definindo principalmente a visão estratégica e os pilares da experiência, para depois criar a estrutura de interação e as diretrizes visuais mais adequadas para o novo conceito.</p>
+        </div>
+        <div>
+          <h2 class="label">Foco</h2>
+          <ul>
+            <li>product strategy</li>
+            <li>product design</li>
+            <li>interaction design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="phones phones--intro">
+      <div class="phone"><div class="phone__screen"><img src="assets/red-intro-1.png" alt="New enjoei home"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
+      <div class="phone"><div class="phone__screen"><img src="assets/red-intro-2.png" alt="Product stacking navigation"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
+      <div class="phone"><div class="phone__screen"><img class="top-crop" src="assets/red-adidas.png" alt="Automatic collection page"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
+    </div>
+
+    <div class="container">
+      <section class="section">
+        <h2 class="label">Contexto de design</h2>
+        <p class="prose">Graças aos seus esforços de construção de marca e à natureza do seu inventário, a Enjoei conquistou um público recorrente de compradores que veem a plataforma como um lugar para encontrar itens de marcas renomadas, modernos e de alta qualidade a preços mais acessíveis, comprando diretamente de quem quer se desfazer de itens que não usa mais. Hoje, o marketplace é líder na venda de produtos de segunda mão, sendo visto como um brechó online bacana onde sempre se encontram boas ofertas. No entanto, ao analisarmos a experiência de descoberta de produtos, identificamos diversos obstáculos e oportunidades para tornar esse processo mais agradável e eficiente, aumentando o GMV (Volume Bruto de Mercadorias) por usuário.</p>
+      </section>
+
+      <section class="section" style="--mt:98px;--label-gap:44px">
+        <h2 class="label">Discovery</h2>
+        <p class="prose">Partindo da hipótese de que o produto não estava oferecendo o suporte ideal à descoberta de produtos, aprofundamos o tema para entender melhor seu desempenho e as necessidades dos usuários existentes. Coletamos dados de navegação e, em seguida, realizamos entrevistas detalhadas com compradores frequentes do Enjoei. Algumas de nossas descobertas incluem:</p>
+      </section>
+
+      <section class="section findings" style="--mt:97px">
+        <h2 class="label">Business data and metrics</h2>
+        <img class="rule" src="assets/rule.svg" alt="" width="1153" height="3">
+        <div class="grid-3">
+          <div class="finding">
+            <h3>Conteúdo de home irrelevante</h3>
+            <p>Apenas 5% dos usuários rolaram a página além da primeira dobra, que era 100% editorial e genérica. Consequentemente, isso não incentiva a descoberta de novos produtos.</p>
+          </div>
+          <div class="finding">
+            <h3>Revendo produtos</h3>
+            <p>O segundo item mais clicado na página inicial foi uma seção que mostrava o histórico de interações com os produtos, bem como as marcas e lojas subsequentes.</p>
+          </div>
+          <div class="finding">
+            <h3>Notificações sobre engamentos</h3>
+            <p>A página de notificações, focada em fornecer atualizações sobre produtos com os quais o usuário interagiu, tem uma taxa de abertura muito alta, chegando a 76%.</p>
+          </div>
+          <div class="finding">
+            <h3>Busca sem objetivo específico</h3>
+            <p>No campo de busca, a maioria das pessoas procura por tópicos amplos, como marcas ou categorias como jaquetas, e filtra por preço, novidades, etc. Isso significa que o objetivo delas é navegar, em vez de procurar por um produto específico.</p>
+          </div>
+          <div class="finding">
+            <h3>Navegação do macro pro micro</h3>
+            <p>Após introduzirmos as subcategorias nos resultados de pesquisa, ajudando as pessoas a refinar suas buscas de termos amplos para termos mais específicos, melhoramos sua taxa de conversão em até 5 vezes.</p>
+          </div>
+          <div class="finding">
+            <h3>Descobrir e depois comprar</h3>
+            <p>A maioria das compras não ocorreu em uma única visita, mas em duas ou mais, onde o usuário salvou o produto, fez uma oferta (pediu um desconto ao vendedor) e só então o comprou.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section findings" style="--mt:82px">
+        <h2 class="label">User interview data</h2>
+        <img class="rule" src="assets/rule.svg" alt="" width="1153" height="3">
+        <div class="grid-3">
+          <div class="finding">
+            <h3>Uso do app pra passar o tempo</h3>
+            <p>Muitas pessoas usam o enjoei diariamente de forma parecida com as redes sociais, em momentos de ócio e quando buscam um endorfina momentânea do scroll</p>
+          </div>
+          <div class="finding">
+            <h3>Busca exploratória domina</h3>
+            <p>A maioria das pessoas entram e acessam a busca sem nada específico em mente. Muitas vezes só querem ver o que tem de novo no seu tamanho ou marcas preferidas</p>
+          </div>
+          <div class="finding">
+            <h3>Acesso fácil a atualizações</h3>
+            <p>Muitas gostariam de ter uma forma mais fácil de acompanhar os produtos dentro dos seus filtros habituais, como tamanho, faixa de preço, estilo, marcas de preferência</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="band band--statement" style="--band-mt:183px;--band-pt:133px;--band-pb:58px;--statement-gap:50px;--pillars-mt:123px">
+      <div class="container">
+        <h2 class="label label--lg">Visão de produto e pilares estratégicos</h2>
+        <p class="statement">Incentivar a descoberta infinita de produtos com uma navegação simples e viciante, baseada em recomendações 100% personalizadas e na facilidade de descobrir achados</p>
+        <div class="pillars">
+          <div>
+            <h3>cada um com o seu enjoei</h3>
+            <p>Uma experiência individual, relevante e baseada na exploração, que cria a sensação de que o usuário sabe exatamente o que gosta e mantém tudo organizado para que ele possa descobrir coisas novas.</p>
+          </div>
+          <div class="divider" aria-hidden="true"><img src="assets/pillar-line.svg" alt="" width="289" height="1"></div>
+          <div>
+            <h3>fácil com scrollar o feed da rede social</h3>
+            <p>Interação simples, baseada em rolagem infinita e navegação em tópicos, onde aproveitamos o interesse inicial do usuário para imergi-lo no assunto por meio de produtos relacionados.</p>
+          </div>
+          <div class="divider" aria-hidden="true"><img src="assets/pillar-line.svg" alt="" width="289" height="1"></div>
+          <div>
+            <h3>continuar de onde parou</h3>
+            <p>Áreas que facilitam a retomada de compras interrompidas e relembram aos usuários buscas e tópicos de interesse, para que eles nunca precisem começar do zero.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section" style="--mt:156px;--label-gap:55px">
+        <h2 class="label label--lg">Insights</h2>
+        <div class="prose">
+          <p>Após a fase de descoberta, surgiu uma direção clara sobre o que transformar para aprimorar a experiência de descoberta, e chegamos a dois focos/momentos que precisávamos incentivar: 1) Explorar produtos que você possa gostar; 2) Navegar pelos produtos com os quais você interagiu e avaliar opções de compra. Com esses dois focos, definimos o que precisávamos criar:</p>
+          <p>Com o diagnóstico finalizado, decidimos repensar o produto, dividindo a descoberta em dois momentos: 1) Explorar e descobrir novos produtos; 2) Navegar novamente pelos produtos com os quais você interagiu.</p>
+          <ul class="spaced">
+            <li>Um ou mais espaços no aplicativo onde o usuário pode navegar indefinidamente por recomendações de produtos personalizadas, que reunimos com base na correlação com suas interações anteriores (produtos pesquisados, visualizados, curtidos, adicionados ao carrinho) e em uma lógica de agrupamento de interesses por tendências.</li>
+            <li>Navegar novamente pelos produtos com os quais interagiu anteriormente para rastreá-los, negociar preços, comparar e comprar.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" style="--mt:76px;--label-gap:49px">
+        <h2 class="label label--lg">A solução</h2>
+        <p class="prose">A reformulação incluiu um novo layout para a página inicial e elementos básicos de navegação (cabeçalho, barra de navegação, menu, etc.), e a nova estrutura foi projetada para permitir um processo de descoberta de produtos dividido em duas fases: descobrir novos produtos e navegar pelos produtos já descobertos, que agora possuem sua própria área dedicada. Além disso, criamos uma lógica automática de agrupamento de produtos que permite aos usuários explorar produtos com base em diferentes temas, como cesta de compras, streetwear ou boho, por exemplo.</p>
+      </section>
+
+      <div class="showcase">
+        <video src="assets/red-hero.mp4" poster="assets/red-hero-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the new enjoei home"></video>
+        <ul class="feature-list">
+          <li><strong>Banners segmentados e automáticos</strong>Um sistema de banners criado por um agente de IA a partir de um conjunto de recursos e identidade visual permite que esse componente seja personalizado por grupos de interesse.</li>
+          <li><strong>Emplilhamento infinito de produtos</strong>Estrutura de navegação infinita em camadas, baseada no empilhamento de produtos e coleções, onde utilizamos o interesse inicial do usuário para oferecer produtos, lojas, marcas ou categorias relacionadas, priorizando o aumento de visualizações de páginas de produtos em vez de um funil de compra único.</li>
+          <li><strong>Home 100% personalizada</strong>Criamos diversas novas categorias de produtos para a página inicial, aumentando a densidade de produtos e variando os formatos de exibição para evitar a rolagem monótona e capturar a atenção do usuário.</li>
+          <li><strong>navbar pílula com ações contextualizadas</strong>O formato de pílula gera menos interferência visual com o conteúdo da página e nos permite criar uma divisão onde a pílula da direita muda de acordo com a página carregada (por exemplo, comprar, vender).</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="band band--phones">
+      <div class="phones">
+        <div class="phone">
+          <div class="phone__screen">
+            <img src="assets/red-saved.png" alt="Saved items area">
+            <div class="saved-bar"><img src="assets/red-saved-bar.png" alt=""></div>
+          </div>
+          <img class="phone__frame" src="assets/phone-frame.png" alt="">
+        </div>
+        <div class="phone"><div class="phone__screen"><img class="top-crop" src="assets/red-adidas.png" alt="Automatic collection page"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
+        <div class="phone"><div class="phone__screen"><img class="top-crop recommended" src="assets/red-recommended.png" alt="Infinite recommendations list"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
+      </div>
+    </section>
+
+    <div class="container captions after-overhang">
+      <div class="grid-3">
+        <p><strong>área de salvos</strong>Criamos uma página no primeiro nível da navegação onde o usuário pode navegar pelos produtos que engajou e acompanhar atualizações de lojas e marcas que segue. Ela é responsável hoje por x% do gmv total do app</p>
+        <p><strong>coleções automáticas</strong>Visando oferecer novas formas de descobrir produtos criamos as coleções automáticas. A ideia é agrupar produtos através de temas de interesse que vão além da categoria, como tendências de moda e lifestyle</p>
+        <p><strong>scroll infinito</strong>No final da home, página de coleções e de produto trouxemos uma lista infinita de recomendações personalizadas. A ideia aqui é sempre dar um caminho para o usuário continuar navegando, sem nunca chegar ao fim da tela</p>
+      </div>
+    </div>
+
+    <section class="band band--results">
+      <div class="container findings">
+        <h2 class="label">Resultados até agora</h2>
+        <img class="rule" src="assets/rule-white.svg" alt="" width="1153" height="3">
+        <div class="grid-3">
+          <div class="finding">
+            <h3>nova área meu enjoei</h3>
+            <p>A área criada tem 35% de taxa de conversão, a maior de todo o produto, superando outras muito mais acessadas e antes de maior relevância, como a busca e a home</p>
+          </div>
+          <div class="finding">
+            <h3>Módulos personalizados home</h3>
+            <p>Não atingimos a home 100% personalizada, mas os que conseguimos subir superam o CTR dos trilhos editoriais em 21%, em média.</p>
+          </div>
+          <div class="finding">
+            <h3>Notificações sobre engamentos</h3>
+            <p>A página de notificações, focada em fornecer atualizações sobre produtos com os quais o usuário interagiu, tem uma taxa de abertura muito alta, chegando a 76%.</p>
+          </div>
+          <div class="finding">
+            <h3>nova transição de abertura PDP</h3>
+            <p>Mudamos a animação antiga de abertura da PDP, antes tradicional, em slide in, para um formato de zoom in/zoom out, facilitando a visualização de produtos. Aumentamos o page view de pdp por sessão em 12%</p>
+          </div>
+          <div class="finding">
+            <h3>baixou, corre lá</h3>
+            <p>O módulo “baixou, corre lá”, que criamos para a home com a intenção de retomar navegação por engajamentos anteriores, tem o maior CTR de toda a home, mesmo sendo impresso sempre a partir da terceira dobra</p>
+          </div>
+          <div class="finding">
+            <h3>tempo de sessão</h3>
+            <p>depois da implementação das iniciativas criadas a partir dessa visão, podemos observar um aumento relevante no engajamento dos usuários no processo de descoberta. +19% page view de produtos e +15% de tempo de sessão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
