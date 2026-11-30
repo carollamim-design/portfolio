@@ -429,6 +429,97 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .case-footer--dark { color: var(--inverse); }
 
 /* --------------------------------------------------------------------------
+   Work page (about / experience)
+   -------------------------------------------------------------------------- */
+
+.site-nav { display: flex; align-items: center; gap: 48px; font-size: 22px; font-weight: 400; }
+.site-nav a { display: inline-flex; align-items: center; gap: 7px; }
+.site-nav a[aria-current="page"] { font-weight: 600; }
+.site-nav a[aria-current="page"]::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  background: url(assets/nav-dot.svg) no-repeat center / 4px 4px;
+}
+.site-nav a:not([aria-current]):hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.work { font-size: 25px; line-height: 35px; font-weight: 500; }
+.work p + p { margin-top: 35px; }
+.work-label { font-size: 25px; line-height: normal; font-weight: 800; text-transform: uppercase; }
+.work-rule { display: block; width: 100%; height: 2px; }
+
+/* two-column rows: label on the left, content from x=756 (584px into the column) */
+.work-row {
+  display: grid;
+  grid-template-columns: minmax(0, 584px) minmax(0, 1fr);
+  align-items: start;
+}
+@media (min-width: 1440px) {
+  /* the design lets the text column run 51px past the right margin (to 635px wide) */
+  .work-row:not(.clients) { grid-template-columns: 584px 635px; margin-right: -51px; }
+  .about p { max-width: 607px; }
+}
+
+.clients { padding-top: 128px; padding-bottom: 104px; }
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 138px);
+  grid-auto-rows: 134px;
+  gap: 10px;
+  justify-content: end;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.logo-grid li {
+  display: grid;
+  place-items: center;
+  padding: 38px 20px;          /* same inner area for every logo: 98 × 58 */
+  background: #d9d9d9;
+  border-radius: 10px;
+}
+.logo-grid img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  filter: brightness(0);       /* all logos rendered in solid black */
+}
+.logo-grid .logo--round img { max-height: 58px; }
+/* temporary: company name until the logo file is available */
+.logo-grid .logo--pending { font-size: 16px; line-height: 1.2; font-weight: 700; text-align: center; text-transform: uppercase; }
+
+.about { padding-top: 45px; }
+
+.experiences { margin-top: 115px; }
+.experiences > .work-label { padding: 29px 0; }
+.experience { padding: 31px 0 69px; }
+.experience h3 { font-size: 25px; line-height: normal; font-weight: 700; text-transform: uppercase; }
+.experience .years { margin-top: 20px; font-size: 25px; line-height: normal; font-weight: 700; }
+
+.projects-list { list-style: none; padding: 0; margin: 48px 0 0; }
+.projects-list li + li { margin-top: 48px; }
+.projects-list h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 14px;
+  font-size: 25px;
+  line-height: 35px;
+  font-weight: 700;
+}
+.projects-list h4 .arrow { width: 32.28px; height: 33.46px; margin-right: 4px; }
+.projects-list h4 .dot { width: 6px; height: 6px; }
+.projects-list p { margin-top: 13px; }
+
+.skills { margin-top: 115px; padding-bottom: 200px; }
+.skills .work-label { margin-bottom: 38px; }
+.skill-rows { list-style: none; padding: 0; margin: 0; }
+.skill-rows li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 15px; }
+.skill-rows li + li { margin-top: 26px; }
+.skill-rows .dot { width: 5px; height: 5px; }
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 
@@ -438,6 +529,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 
 @media (max-width: 1100px) {
   :root { --col-gap: 48px; }
+  .work-row { grid-template-columns: 1fr; row-gap: 32px; }
+  .logo-grid { justify-content: start; }
   .intro h1 { margin-right: 0; }
   .portrait { position: relative; top: auto; right: auto; margin-top: 48px; }
   .projects { margin-top: 120px; }
@@ -452,6 +545,28 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   :root { --fs-body: 17px; --lh-body: 26px; --gutter: 16px; --panel-radius: 28px; }
 
   .project-title .sep--line, .project .project-title .sep--dot { display: none; }
+  .home-header { flex-wrap: wrap; row-gap: 12px; }
+  .site-nav { gap: 24px; font-size: 16px; }
+  .work { font-size: 18px; line-height: 27px; }
+  .work p + p { margin-top: 27px; }
+  .work-label, .experience h3, .experience .years, .projects-list h4 { font-size: 18px; line-height: 27px; }
+  .experience .years { margin-top: 4px; }
+  .clients { padding: 56px 0; }
+  .logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; gap: 8px; }
+  .logo-grid li { aspect-ratio: 138 / 134; padding: 0; min-height: 0; overflow: hidden; }
+  .logo-grid img { max-width: 71%; max-height: 43%; }
+  .logo-grid .logo--round img { max-height: 43%; }
+  .about { padding-top: 32px; }
+  .experiences { margin-top: 64px; }
+  .experiences > .work-label { padding: 20px 0; }
+  .experience { padding: 24px 0 48px; }
+  .experience .work-row { row-gap: 16px; }
+  .projects-list { margin-top: 32px; }
+  .projects-list li + li { margin-top: 32px; }
+  .projects-list h4 .arrow { width: 22px; height: 23px; }
+  .skills { margin-top: 64px; padding-bottom: 96px; }
+  .skills .work-label { margin-bottom: 20px; }
+  .skill-rows li + li { margin-top: 8px; }
   .timeline .what { white-space: normal; }  /* titles wrap on phones; a hanging divider looks broken */
   .home-header { padding-top: 24px; font-size: 16px; }
   .home-header .name { font-size: 17px; }
