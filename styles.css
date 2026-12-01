@@ -243,8 +243,6 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .case-header .back { display: inline-flex; width: 44px; height: 44px; align-items: center; margin-left: -10px; padding-left: 10px; }
 .case-header .back img { width: 24.26px; height: 22.31px; }
 .case-header .brand { text-transform: uppercase; }
-.case-header .location { justify-self: end; gap: 7px; }
-.case-header .site-nav { justify-self: end; font-weight: 400; }
 
 .hero { display: flex; justify-content: center; padding-top: var(--hero-pt, 9px); }
 .hero video { object-fit: cover; }
@@ -540,7 +538,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 
   .project-title .sep--line, .project .project-title .sep--dot { display: none; }
   /* hamburger menu: items collapse into a dropdown on the right */
-  .home-header, .case-header { position: relative; }
+  .home-header { position: relative; }
   .menu-toggle {
     display: inline-flex;
     flex-direction: column;
@@ -579,7 +577,6 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
     font-size: 18px;
   }
   .site-nav.is-open { display: flex; }
-  .case-header .site-nav { background: #1a1a1a; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); }
   .work { font-size: 17px; line-height: 27px; padding-bottom: 96px; }
   .work-label, .experience h3, .projects-list h4 { font-size: 17px; line-height: 24px; }
   .about-hero { padding-top: 40px; margin-bottom: 48px; }
@@ -611,9 +608,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   .project .row-rule { margin-top: 32px; }
   .project .go { width: 44px; height: 44px; }
 
-  .case-header { padding-top: 24px; grid-template-columns: auto 1fr auto; column-gap: 16px; }
-  .case-header .menu-toggle { grid-column: 3; }
-  .case-header .brand { display: none; }
+  .case-header { padding-top: 24px; }
   .hero { padding-top: 32px; }
   .hero video { width: 100% !important; max-width: 300px; height: auto !important; max-height: none; }
   .hero--farm video { max-width: none; border-radius: 20px; }
