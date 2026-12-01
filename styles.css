@@ -164,7 +164,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
 .intro { position: relative; padding-top: 89px; }
 .intro h1 {
   margin-left: 4px;
-  margin-right: -118px;          /* the statement runs past the text column in the design */
+  margin-right: 0;
   max-width: 1282px;
   font-size: clamp(44px, 8.27vw, 125px);
   line-height: 1.12;
@@ -173,10 +173,10 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
 
 .portrait {
   position: absolute;
-  top: 274px;                    /* 377 − 103 in the design */
-  right: 115px;
-  width: 234px;
-  height: 234px;
+  top: 275px;                    /* 378 − 103 in the design */
+  right: 47px;
+  width: 326px;
+  height: 326px;
   border-radius: 50%;
   overflow: hidden;
   box-shadow: inset 4px 0 60px rgba(168, 168, 168, 0.1);
@@ -191,7 +191,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
   object-fit: cover;
 }
 
-.projects { margin-top: 256px; margin-bottom: 336px; list-style: none; padding: 0; }
+.projects { margin-top: 269px; margin-bottom: 336px; list-style: none; padding: 0; }
 .project a {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -524,6 +524,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
    -------------------------------------------------------------------------- */
 
 @media (min-width: 1440px) {
+  .intro h1 { margin-right: -118px; }   /* the headline runs past the text column in the design */
   .statement { margin-right: -77px; }   /* design lets the statement run past the text column */
 }
 
