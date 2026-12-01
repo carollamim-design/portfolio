@@ -273,14 +273,29 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .hero { display: flex; justify-content: center; padding-top: var(--hero-pt, 9px); }
 .hero video { object-fit: cover; }
 .hero--farm { --hero-pt: 47px; }
+.hero--mu { --hero-pt: 20px; }
+/* First-fold media: as tall as the design allows, but never taller than the
+   window minus what sits above it (header + top spacing) and a 24px breathing
+   room, so the whole mockup is visible without scrolling. Width follows the
+   aspect ratio. svh (falls back to vh) ignores mobile browser toolbars. */
+.hero video { width: auto; max-width: 100%; }
 .hero--farm video {
-  width: 1083px;
   aspect-ratio: 1083 / 648;
   border-radius: 35px;
+  height: clamp(320px, calc(100vh - 157px), 648px);
+  height: clamp(320px, calc(100svh - 157px), 648px);
+  max-height: calc((100vw - 2 * var(--gutter)) * 648 / 1083);   /* keep the full width on narrow windows */
 }
-.hero--phone video { width: 363px; aspect-ratio: 363 / 741; }
-.hero--mu { --hero-pt: 20px; }
-.hero--mu video { width: 353px; aspect-ratio: 353 / 720; }
+.hero--phone video {
+  aspect-ratio: 363 / 741;
+  height: clamp(360px, calc(100vh - 119px), 741px);
+  height: clamp(360px, calc(100svh - 119px), 741px);
+}
+.hero--mu video {
+  aspect-ratio: 353 / 720;
+  height: clamp(360px, calc(100vh - 130px), 720px);
+  height: clamp(360px, calc(100svh - 130px), 720px);
+}
 
 .panel {
   display: flow-root;
@@ -634,7 +649,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   .case-header .menu-toggle { grid-column: 3; }
   .case-header .brand { display: none; }
   .hero { padding-top: 32px; }
-  .hero video { width: 100% !important; max-width: 300px; }
+  .hero video { width: 100% !important; max-width: 300px; height: auto !important; max-height: none; }
   .hero--farm video { max-width: none; border-radius: 20px; }
   .panel { padding-top: 56px; }
   .panel--end { padding-bottom: 96px; }
