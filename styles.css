@@ -425,7 +425,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
    Work page (about / experience)
    -------------------------------------------------------------------------- */
 
-.site-nav { display: flex; align-items: center; gap: 48px; font-size: 22px; font-weight: 400; }
+.site-nav { display: flex; align-items: center; gap: 36px; font-size: 22px; font-weight: 400; text-transform: uppercase; }
 .menu-toggle { display: none; }
 .site-nav a { display: inline-flex; align-items: center; gap: 7px; }
 .site-nav a[aria-current="page"] { font-weight: 600; }
@@ -455,7 +455,9 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
 }
 
 /* Opening: big "Sobre." title with two short paragraphs beside it */
-.about-hero { padding-top: 89px; margin-bottom: 175px; }
+.about-hero { padding-top: 89px; margin-bottom: 93px; }
+/* description starts level with the top of the letters of the big title */
+.about-hero > div { margin-top: 38px; }
 .about-hero h1 {
   margin-left: 4px;
   font-size: clamp(56px, 8.27vw, 125px);
@@ -583,6 +585,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; }
   .about-hero h1 { margin-left: 0; }
   .about-hero p { padding-left: 0; }
   .about-hero p + p { margin-top: 16px; }
+  .about-hero > div { margin-top: 0; }
   .clients { padding: 40px 0 56px; }
   .logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; gap: 8px; }
   .logo-grid li { aspect-ratio: 138 / 134; padding: 0 10px; min-height: 0; overflow: hidden; }
