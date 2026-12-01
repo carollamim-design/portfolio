@@ -302,54 +302,57 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   margin-top: var(--panel-mt, 17px);
   background: var(--bg);
   border-radius: var(--panel-radius) var(--panel-radius) 0 0;
-  padding-top: 121px;
+  padding-top: 132px;
 }
 .panel--end { padding-bottom: var(--panel-pb, 232px); }
 .hero--farm + .panel { --panel-mt: 73px; }
 .hero--mu + main .panel { --panel-mt: 26px; }
 
-.case-title { margin-left: 2px; }
+.case-title { margin-left: 12px; font-weight: 500; }
 
 .facts {
   display: grid;
-  grid-template-columns: minmax(0, 682px) 262px;
+  grid-template-columns: minmax(0, 682px) 306px;
   justify-content: space-between;
-  row-gap: 114px;
-  margin-top: var(--facts-mt, 104px);
+  row-gap: 80px;
+  margin-top: 84px;
 }
-.facts .label { margin-bottom: 37px; }
+.facts .label { margin-bottom: 26px; }
 .facts .client-place { margin-top: 7px; }
 .facts .client-name { font-weight: 600; }
 .facts ul { list-style: none; padding: 0; }
 .facts ul li + li { margin-top: 11px; }
 
-.phones--intro { margin-top: 110px; }
+.phones--intro { margin-top: 80px; }
 
-.section { margin-top: var(--mt, 186px); }
-.section .label { margin-bottom: var(--label-gap, 61px); }
+/* Project template rhythm: 80px between every block; 29px from a 20px
+   section label to its text, ~50px from a 25px label. */
+.section { margin-top: var(--mt, 80px); }
+.section .label { margin-bottom: var(--label-gap, 29px); }
+.section .label--lg { margin-bottom: var(--label-gap, 52px); }
 .prose { max-width: 1155px; }
 .prose ul.spaced { margin-top: var(--lh-body); }
 .prose ul.spaced li + li { margin-top: var(--lh-body); }
 
-.media-wide { margin-top: 45px; }
+.media-wide { margin-top: 80px; }
 .media-wide img { width: 100%; aspect-ratio: 1155 / 644; object-fit: cover; }
 
 /* Black full-bleed band */
 .band { display: flow-root; background: var(--ink); color: var(--inverse); }
-.band--statement { margin-top: var(--band-mt, 112px); padding: var(--band-pt, 147px) 0 var(--band-pb, 117px); }
-.band--statement .label { margin-bottom: var(--statement-gap, 42px); }
+.band--statement { margin-top: 80px; padding: 95px 0 83px; }
+.band--statement .label { margin-bottom: 50px; font-size: 25px; font-weight: 500; }
 .statement {
   max-width: 1245px;
   font-size: var(--fs-statement);
   line-height: var(--lh-statement);
-  font-weight: 500;
+  font-weight: 400;
   font-style: italic;
 }
 .pillars {
   display: grid;
   grid-template-columns: minmax(0, 306px) 1px minmax(0, 306px) 1px minmax(0, 306px);
   justify-content: space-between;
-  margin-top: var(--pillars-mt, 55px);
+  margin-top: 31px;
 }
 .pillars h3 { font-size: 25px; line-height: normal; max-width: 241px; min-height: 60px; }
 .pillars p { margin-top: 32px; }
@@ -371,12 +374,12 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   column-gap: var(--col-gap);
 }
 
-.deliverables { margin-top: 69px; }
-.deliverables h3 { font-size: 20px; line-height: normal; margin-bottom: 27px; }
+.deliverables { margin-top: 79px; }
+.deliverables h3 { font-size: 20px; line-height: 30px; margin-bottom: 21px; }
 .deliverables ul { margin-top: var(--lh-body); }
 
 /* Style guide composition (two overlapping boards) */
-.band--styleguide { margin-top: 189px; padding: 140px 0 139px; }
+.band--styleguide { margin-top: 80px; padding: 140px 0 139px; }
 .styleguide {
   position: relative;
   width: 100%;
@@ -389,8 +392,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .styleguide .board-a img { height: 101.4%; margin-top: -1.4%; object-fit: fill; }
 .styleguide .board-b { right: 0; width: 71.91%; }
 
-.phones--gallery { margin-top: var(--mt, 140px); }
-.phones--gallery + .phones--gallery { margin-top: 91px; }
+.phones--gallery { margin-top: 80px; }
+.phones--gallery + .phones--gallery { margin-top: 81px; }
 
 /* Findings cards (enjoei redesign) */
 .findings .label { margin-bottom: 0; }
@@ -406,7 +409,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   justify-content: start;
   column-gap: 107px;
   align-items: start;
-  margin-top: 129px;
+  margin-top: 80px;
   padding-left: 260px;
 }
 .showcase video { width: 100%; aspect-ratio: 366.5 / 756.4; border-radius: 60px; object-fit: cover; }
@@ -415,10 +418,10 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .feature-list strong { display: block; margin-bottom: 15px; }
 
 /* Band where phones overhang below the black area */
-.band--phones { margin-top: 217px; padding-top: 120px; }
+.band--phones { margin-top: 80px; padding-top: 120px; }
 .band--phones .phones { width: min(1082px, 100% - 2 * var(--gutter)); margin-bottom: -134px; position: relative; }
 .band--phones .phone { width: 322px; aspect-ratio: 322 / 658; }
-.after-overhang { margin-top: 177px; }
+.after-overhang { margin-top: 144px; }
 .captions { width: min(1082px, 100% - 2 * var(--gutter)); font-size: 16px; line-height: normal; }
 .captions .grid-3 { grid-template-columns: repeat(3, minmax(0, 322px)); justify-content: space-between; column-gap: 24px; }
 .captions p { padding-left: 17px; max-width: 327px; }
@@ -427,7 +430,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .phone__screen .saved-bar img { width: 100%; height: auto; transform: translateY(-35.49%); }
 .phone__screen > img.recommended { top: 6.4%; }
 
-.band--results { margin-top: 114px; padding: 93px 0 160px; }
+.band--results { margin-top: 80px; padding: 93px 0 160px; }
 
 /* Magic upload: light panel ends in the middle of the first phone row */
 .panel--split { padding-bottom: 0; }
