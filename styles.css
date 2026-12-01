@@ -43,7 +43,7 @@ p + p { margin-top: var(--lh-body); }
 
 ul { margin: 0; padding-left: 30px; }
 
-h1, h2, h3 { margin: 0; font-weight: 700; }
+h1, h2, h3, h4 { margin: 0; font-weight: 700; }
 
 .container {
   width: min(var(--content), 100% - 2 * var(--gutter));
@@ -455,7 +455,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 }
 
 /* Opening: big "Sobre." title with two short paragraphs beside it */
-.about-hero { padding-top: 89px; margin-bottom: 92px; }
+.about-hero { padding-top: 89px; margin-bottom: 175px; }
 .about-hero h1 {
   margin-left: 4px;
   font-size: clamp(56px, 8.27vw, 125px);
@@ -465,7 +465,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .about-hero p { padding-left: 9px; }
 .about-hero p + p { margin-top: 25px; }
 
-.clients { padding-top: 50px; padding-bottom: 111px; }
+.clients { padding-top: 30px; padding-bottom: 41px; }
 .logo-grid {
   display: grid;
   grid-template-columns: repeat(4, 138px);
@@ -493,14 +493,14 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 /* temporary: company name until the logo file is available */
 .logo-grid .logo--pending { font-size: 16px; line-height: 1.2; font-weight: 700; text-align: center; text-transform: uppercase; }
 
-.experiences > .work-label { padding: 33px 0; }
+.experiences > .work-label { padding: 32px 0; }
 /* each experience: name + years on one line at left, text on the right */
-.experience { padding: 15px 0 33px; }
-.experience h3 { margin-top: 17px; font-size: 20px; line-height: 24px; font-weight: 700; text-transform: uppercase; }
+.experience { padding: 44px 0 52px; }
+.experience h3 { margin-top: 5px; font-size: 18px; line-height: 22px; font-weight: 700; text-transform: uppercase; }
 .experience .years { margin-left: 9px; font-weight: 400; text-transform: none; }
 
-.projects-list { list-style: none; padding: 0; margin: 30px 0 0; }
-.projects-list li + li { margin-top: 32px; }
+.projects-list { list-style: none; padding: 0; margin: 40px 0 0; }
+.projects-list li + li { margin-top: 35px; }
 .projects-list h4 {
   display: flex;
   flex-wrap: wrap;
@@ -511,7 +511,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   font-weight: 700;
 }
 .projects-list h4 .dot { width: 5px; height: 5px; }
-.projects-list p { margin-top: 4px; }
+.projects-list p { margin-top: 15px; }
 
 /* --------------------------------------------------------------------------
    Responsive
