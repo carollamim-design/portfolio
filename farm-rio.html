@@ -14,7 +14,8 @@
   <header class="container case-header">
     <a class="back" href="index.html" aria-label="Voltar para a página inicial"><img src="assets/back-arrow.svg" alt="" width="24.2649" height="22.3083"></a>
     <span class="brand">Farm</span>
-    <nav class="site-nav" aria-label="Principal">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="menu" aria-label="Principal">
       <a href="index.html" aria-current="page">trabalhos</a>
       <a href="about.html">sobre</a>
       <a href="https://www.linkedin.com/in/carolinalamim" target="_blank" rel="noopener">linkedin</a>
@@ -177,5 +178,6 @@
       <div class="phone"><div class="phone__screen"><img src="assets/farm-g2-3.png" alt="Tela do app"></div><img class="phone__frame" src="assets/phone-frame.png" alt=""></div>
     </div>
   </main>
+  <script src="menu.js" defer></script>
 </body>
 </html>
